@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #f7f4ef;
+    color: #161618;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    overflow-x: clip;
+  }
+
+  :focus-visible {
+    outline: 2px solid #c81e1e;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Registration print-dot matrix motif (solid dots, zero gradients) */
+.print-grid-subtle {
+  background-image: radial-gradient(#d8d1c6 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.logo-blend {
+  mix-blend-mode: multiply;
+}

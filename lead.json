@@ -1,0 +1,254 @@
+{
+  "lead_id": "ahura-dessigns-navsari",
+  "business_name": "Ahura Dessigns",
+  "tagline": "Logo, Graphics, Banner Design and Print",
+  "subtitle": "The Sign Shop of Perfection",
+  "category": "Branding, Signage, Graphic Design & Printing Studio",
+  "founded_year": 1992,
+  "founder": "Nevill Guarrd",
+  "domain": "ahuradessigns.com",
+  "website_url": "https://ahuradessigns.com/",
+  "location": {
+    "address_line": "6-7, Ava Baug Shopping Center, Seth Shapoorji Jokhi Marg, Opp. Navsari Bus Port",
+    "city": "Navsari",
+    "state": "Gujarat",
+    "pincode": "396445",
+    "country": "India",
+    "full_address": "6-7, Ava Baug Shopping Center, Seth Shapoorji Jokhi Marg, Opp. Navsari Bus Port, Navsari - 396445, Gujarat, India",
+    "latitude": 20.9452337,
+    "longitude": 72.9342497,
+    "maps_embed_url": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14904.725147584644!2d72.9342497!3d20.9452337!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x18fb8601c071559a!2sAhura%20Dessigns!5e0!3m2!1sen!2sin!4v1662614255297!5m2!1sen!2sin",
+    "maps_directions_url": "https://www.google.com/maps/dir/?api=1&destination=20.9452337,72.9342497"
+  },
+  "contact": {
+    "phones": [
+      "+91 98252 73377",
+      "+91 82002 67180"
+    ],
+    "primary_phone": "+91 98252 73377",
+    "secondary_phone": "+91 82002 67180",
+    "email": "ahuradessigns@gmail.com"
+  },
+  "story": {
+    "headline": "Founded in 1992 by Nevill Guarrd in Navsari, Gujarat",
+    "body": "Founded in 1992 by Nevill Guarrd, Ahura Dessigns has come a long way from its beginning based in Navsari, Gujarat. When we first started, our passion for creating the first sign shop of perfection drove us to start our own business. We are dedicated to providing you with the very best of workmanship, with an emphasis on In-shop Branding, Vehicle Graphics, Outdoor Media, LED Signs, Logo Designing, and commercial printing."
+  },
+  "milestones": [
+    {
+      "label": "Designs Created",
+      "value": "39K",
+      "numeric": 39,
+      "suffix": "K"
+    },
+    {
+      "label": "Design Printed",
+      "value": "26K",
+      "numeric": 26,
+      "suffix": "K"
+    },
+    {
+      "label": "Vehicle Prints",
+      "value": "1.2K",
+      "numeric": 1.2,
+      "suffix": "K"
+    },
+    {
+      "label": "Satisfied Clients",
+      "value": "10K",
+      "numeric": 10,
+      "suffix": "K"
+    }
+  ],
+  "why_choose_us": [
+    {
+      "id": "unique",
+      "title": "Unique Design",
+      "description": "Custom mix of symbols, calligraphy, graphic art, and brand identity crafted to stand out.",
+      "icon": "/assets/Creative.svg"
+    },
+    {
+      "id": "fast",
+      "title": "Fast Process",
+      "description": "Streamlined design-to-print workflow respected by industrial, automotive, and retail clients.",
+      "icon": "/assets/Speed.svg"
+    },
+    {
+      "id": "variety",
+      "title": "Vast Variety",
+      "description": "Over 30 design, signage, branding, stationery, and specialty printing solutions under one roof.",
+      "icon": "/assets/Options.svg"
+    },
+    {
+      "id": "affordable",
+      "title": "Affordable Prices",
+      "description": "Competitive print and signage rates without compromising workmanship or material durability.",
+      "icon": "/assets/Discount.svg"
+    }
+  ],
+  "core_services": [
+    {
+      "id": "safety-signage",
+      "code": "SRV-01",
+      "title": "Safety Signage & Posters",
+      "short": "Industrial & Commercial Safety Signs",
+      "description": "Industrial safety signs are designed to promote safety by informing workers, operators, and passersby of potential dangers in certain areas, near equipment, or in proximity to hazardous materials.",
+      "image": "/assets/Safety-Sign.jpg",
+      "plate_color": "#D4731A",
+      "deliverables": [
+        "Hazard & warning boards",
+        "Equipment safety labels",
+        "Industrial safety posters",
+        "Site directional markers"
+      ]
+    },
+    {
+      "id": "in-shop-branding",
+      "code": "SRV-02",
+      "title": "In-shop Branding",
+      "short": "Name Boards, Stickers & Display Units",
+      "description": "We offer in-shop branding products like name boards, stickers, banners, floor-standing units, and product display units — tailored to how each client wants to present their space.",
+      "image": "/assets/Branding.jpg",
+      "plate_color": "#0A84B8",
+      "deliverables": [
+        "Name boards & wall graphics",
+        "Floor-standing display units",
+        "Interior stickers & decals",
+        "Showroom & clinic branding"
+      ]
+    },
+    {
+      "id": "advertisement",
+      "code": "SRV-03",
+      "title": "Advertisement & Print",
+      "short": "Flex Banners, Eco Vinyl & Hoardings",
+      "description": "Connect with your clients through custom advertisement design that tells your story and invites them back for more. We create effective print ads at a competitive price with informative text and appealing graphics.",
+      "image": "/assets/Outdoor-Branding.jpg",
+      "plate_color": "#C81E1E",
+      "deliverables": [
+        "Flex banners & eco vinyl",
+        "Outdoor hoarding design & print",
+        "ACP boards & elevation",
+        "Campaign posters & flyers"
+      ]
+    },
+    {
+      "id": "vehicle-graphics",
+      "code": "SRV-04",
+      "title": "Vehicle Graphics",
+      "short": "Bike, Car & Bus Wraps & Radium Prints",
+      "description": "If you are looking for custom vehicle wrap design to have a unique identity, we craft eye-catching bike, car, bus, and commercial fleet graphics with durable radium and vinyl prints.",
+      "image": "/assets/Vehicle-Graphics.jpg",
+      "plate_color": "#4D9E24",
+      "deliverables": [
+        "Commercial fleet & ambulance wraps",
+        "Bike, car & bus graphics",
+        "Radium reflective prints",
+        "Cut-vinyl stickers & lettering"
+      ]
+    },
+    {
+      "id": "logo-design",
+      "code": "SRV-05",
+      "title": "Logo Design",
+      "short": "Brand Identity, Brochures & Social Media",
+      "description": "We know how to make the perfect mix of symbols, calligraphy, design art, and other aesthetic graphical elements to create a distinctive logo that helps your brand gain high visibility.",
+      "image": "/assets/Logo-Design.jpg",
+      "plate_color": "#161618",
+      "deliverables": [
+        "Custom logo & symbol marks",
+        "Corporate identity systems",
+        "Brochure & catalog design",
+        "Digital & social media creatives"
+      ]
+    },
+    {
+      "id": "acrylic-led-sign",
+      "code": "SRV-06",
+      "title": "Acrylic LED Sign",
+      "short": "3D Acrylic Letters & Illuminated Boards",
+      "description": "LED signboards and 3D acrylic letters are the modern way of representing your brand. They look more refined than standard glow sign boards and are built to be more reliable than traditional signage.",
+      "image": "/assets/LED-Sign.jpg",
+      "plate_color": "#0A84B8",
+      "deliverables": [
+        "3D illuminated acrylic letters",
+        "Backlit & frontlit LED boards",
+        "Custom storefront fascias",
+        "Long-life outdoor signage"
+      ]
+    }
+  ],
+  "full_service_catalog": [
+    { "name": "Catalog Design & Print", "category": "Marketing" },
+    { "name": "Brochure Design & Print", "category": "Marketing" },
+    { "name": "Promotional Pen Print", "category": "Marketing" },
+    { "name": "Event Badges Design & Print", "category": "Marketing" },
+    { "name": "Leaflets Design & Print", "category": "Marketing" },
+    { "name": "Advertisement Design & Print", "category": "Marketing" },
+    { "name": "Poster Design & Print", "category": "Marketing" },
+    { "name": "Hoarding Design & Print", "category": "Signage" },
+    { "name": "Banner Design & Print", "category": "Signage" },
+    { "name": "Sign Boards Design & Print", "category": "Signage" },
+    { "name": "Window Film Design & Print", "category": "Signage" },
+    { "name": "Vinyl Film Design & Print", "category": "Signage" },
+    { "name": "Glass Films Printing", "category": "Signage" },
+    { "name": "Safety Signage & Posters", "category": "Signage" },
+    { "name": "Acrylic LED Sign Boards", "category": "Signage" },
+    { "name": "Stationery Design & Print", "category": "Corporate" },
+    { "name": "Business-Card Design & Print", "category": "Corporate" },
+    { "name": "Identity Cards Design & Print", "category": "Corporate" },
+    { "name": "Annual Reports Design & Print", "category": "Corporate" },
+    { "name": "PVC Label Design & Print", "category": "Corporate" },
+    { "name": "Name Badges Design & Print", "category": "Corporate" },
+    { "name": "Stickers Design & Print", "category": "Corporate" },
+    { "name": "Tag Design & Print", "category": "Corporate" },
+    { "name": "Custom Graphic Design & Print", "category": "Specialty" },
+    { "name": "Residence Wallpapers Design", "category": "Specialty" },
+    { "name": "Corporate Wallpapers Design", "category": "Specialty" },
+    { "name": "Menu Design & Print", "category": "Specialty" },
+    { "name": "Photo Repair Service", "category": "Specialty" },
+    { "name": "CD Cover Design & Print", "category": "Specialty" },
+    { "name": "Flyer Design & Print", "category": "Marketing" },
+    { "name": "Wedding Cards Design & Print", "category": "Specialty" },
+    { "name": "Invitation Cards Design & Print", "category": "Specialty" }
+  ],
+  "testimonials": [
+    {
+      "id": "lions",
+      "quote": "Ahura Dessings has completely surpassed our expectations. We have no regrets! Graphics is worth much more than we paid.",
+      "client": "Lions Orthopedic Hospital",
+      "role": "Verified Customer",
+      "logo": "/assets/Lions.jpg"
+    },
+    {
+      "id": "honda",
+      "quote": "Ahura Dessings is highly recommendable for quality jobs at affordable prices and great customer service.",
+      "client": "Raghuvanshi Honda",
+      "role": "Verified Customer",
+      "logo": "/assets/Honda.jpg"
+    },
+    {
+      "id": "kataria",
+      "quote": "No Wonder they say Ahura Dessigns is the sign shop of perfection. It was very respectful of our time.",
+      "client": "Kataria Automobiles",
+      "role": "Verified Customer",
+      "logo": "/assets/Kataria.jpg"
+    },
+    {
+      "id": "prabhakunj",
+      "quote": "They are very quick and very professional work. The behavior of owner is so kind. Highly recommended for branding.",
+      "client": "Prabhakunj",
+      "role": "Verified Customer",
+      "logo": "/assets/Prabhakunj.jpg"
+    }
+  ],
+  "clients": [
+    "Aai Shree Khodiyar Jewellers",
+    "HLE Glascoat",
+    "Neo Politan Pizza",
+    "Kataria Automobiles",
+    "Lions Orthopedic Hospital",
+    "Raghuvanshi Honda",
+    "Prabhakunj",
+    "Mahendra Brothers Exports Pvt. Ltd."
+  ]
+}
